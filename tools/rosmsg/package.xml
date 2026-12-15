@@ -27,6 +27,7 @@
   <author email="jacob@openrobotics.org">Jacob Perron</author>
 
   <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>diagnostic_msgs</build_depend>
 
   <exec_depend version_gte="0.6.4">catkin</exec_depend>
   <exec_depend>genmsg</exec_depend>
@@ -39,7 +40,6 @@
   <test_depend>rostest</test_depend>
   <test_depend>std_msgs</test_depend>
   <test_depend>std_srvs</test_depend>
-  <test_depend>diagnostic_msgs</test_depend>
 
   <export>
     <rosdoc config="rosdoc.yaml"/>
