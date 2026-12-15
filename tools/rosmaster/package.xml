@@ -22,6 +22,7 @@
   <buildtool_depend version_gte="0.5.68">catkin</buildtool_depend>
 
   <build_depend>xmlrpcpp</build_depend>
+  <depend>yaml-cpp</depend>
 
   <exec_depend>rosgraph</exec_depend>
   <exec_depend>xmlrpcpp</exec_depend>
